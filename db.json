@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-11-28T11:03:35.881582+00:00",
+  "updated_at": "2026-11-28T19:07:03.867579+00:00",
   "missions": {
     "6506009703": {
       "id": "6506009703",
@@ -20088,6 +20088,32 @@
       "score": 3,
       "analyzed_at": "2026-11-28T10:54:33.018756+00:00",
       "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:bc1b27ed1d2472edb63c": {
+      "id": "rentahuman:bc1b27ed1d2472edb63c",
+      "title": "Test a pre-release iPhone fitness app on 2 iPhones, Apple Watch and AirPlay TV (about 2.75 h)",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/bc1b27ed1d2472edb63c",
+      "repository": "",
+      "created_at": "2026-11-28T18:57:59.553998+00:00",
+      "updated_at": "2026-11-28T18:57:59.553999+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-11-28T18:57:59.554000+00:00",
+      "analysis": {
+        "id": "rentahuman:bc1b27ed1d2472edb63c",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "HIGH",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-11-28T18:57:59.556688+00:00",
+      "analysis_model": "TENA-IZY"
     }
   },
   "history": [
@@ -20175,6 +20201,11 @@
       "action": "TENA_IZY_RUN",
       "timestamp": "2026-11-28T11:03:35.881574+00:00",
       "new_missions": 2
+    },
+    {
+      "action": "TENA_IZY_RUN",
+      "timestamp": "2026-11-28T19:07:03.867571+00:00",
+      "new_missions": 1
     }
   ],
   "telegram": {
@@ -20183,8 +20214,8 @@
   "system": {
     "status": "RUNNING",
     "current_mission": "6505130872",
-    "last_scan": "2026-11-28T11:03:35.881431+00:00",
-    "total_found": 773,
+    "last_scan": "2026-11-28T19:07:03.867448+00:00",
+    "total_found": 774,
     "total_completed": 0
   }
 }
