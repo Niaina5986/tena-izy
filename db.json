@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-11-28T19:07:03.867579+00:00",
+  "updated_at": "2026-11-29T00:49:09.454152+00:00",
   "missions": {
     "6506009703": {
       "id": "6506009703",
@@ -20114,6 +20114,32 @@
       "score": 4,
       "analyzed_at": "2026-11-28T18:57:59.556688+00:00",
       "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:da65298e047ad4fcc7d7": {
+      "id": "rentahuman:da65298e047ad4fcc7d7",
+      "title": "Going somewhere this holiday season? We’ll pay you to try a new way of mapping your trip.",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/da65298e047ad4fcc7d7",
+      "repository": "",
+      "created_at": "2026-11-29T00:40:05.491604+00:00",
+      "updated_at": "2026-11-29T00:40:05.491605+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-11-29T00:40:05.491607+00:00",
+      "analysis": {
+        "id": "rentahuman:da65298e047ad4fcc7d7",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-11-29T00:40:05.495552+00:00",
+      "analysis_model": "TENA-IZY"
     }
   },
   "history": [
@@ -20206,6 +20232,11 @@
       "action": "TENA_IZY_RUN",
       "timestamp": "2026-11-28T19:07:03.867571+00:00",
       "new_missions": 1
+    },
+    {
+      "action": "TENA_IZY_RUN",
+      "timestamp": "2026-11-29T00:49:09.454145+00:00",
+      "new_missions": 1
     }
   ],
   "telegram": {
@@ -20214,8 +20245,8 @@
   "system": {
     "status": "RUNNING",
     "current_mission": "6505130872",
-    "last_scan": "2026-11-28T19:07:03.867448+00:00",
-    "total_found": 774,
+    "last_scan": "2026-11-29T00:49:09.454017+00:00",
+    "total_found": 775,
     "total_completed": 0
   }
 }
