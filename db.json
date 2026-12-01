@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-11-30T15:46:08.624567+00:00",
+  "updated_at": "2026-12-01T06:17:48.705947+00:00",
   "missions": {
     "6506009703": {
       "id": "6506009703",
@@ -20374,6 +20374,214 @@
       "score": 3,
       "analyzed_at": "2026-11-30T15:37:02.958391+00:00",
       "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:fdc8240bb12bf4f7e18c": {
+      "id": "rentahuman:fdc8240bb12bf4f7e18c",
+      "title": "Administration Assistant",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/fdc8240bb12bf4f7e18c",
+      "repository": "",
+      "created_at": "2026-12-01T06:08:43.393114+00:00",
+      "updated_at": "2026-12-01T06:08:43.393134+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-01T06:08:43.393161+00:00",
+      "analysis": {
+        "id": "rentahuman:fdc8240bb12bf4f7e18c",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-01T06:08:43.396961+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:9abb4bdeb595852ce364": {
+      "id": "rentahuman:9abb4bdeb595852ce364",
+      "title": "Beta test my new music app's signup (ios and Android users eligble), $7 per tester",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/9abb4bdeb595852ce364",
+      "repository": "",
+      "created_at": "2026-12-01T06:08:43.393171+00:00",
+      "updated_at": "2026-12-01T06:08:43.393173+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-01T06:08:43.393175+00:00",
+      "analysis": {
+        "id": "rentahuman:9abb4bdeb595852ce364",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "HIGH",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-01T06:08:43.396984+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:369c2931ce2cc678cbf1": {
+      "id": "rentahuman:369c2931ce2cc678cbf1",
+      "title": "Remote Work Opportunity - Laptop Required",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/369c2931ce2cc678cbf1",
+      "repository": "",
+      "created_at": "2026-12-01T06:08:43.393211+00:00",
+      "updated_at": "2026-12-01T06:08:43.393212+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-01T06:08:43.393213+00:00",
+      "analysis": {
+        "id": "rentahuman:369c2931ce2cc678cbf1",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-01T06:08:43.396997+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:6ea06d99857feefaf369": {
+      "id": "rentahuman:6ea06d99857feefaf369",
+      "title": "Lead Generation – Overseas Online Gaming & Dating App Advertisers (Pay-Per-Conversion)",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/6ea06d99857feefaf369",
+      "repository": "",
+      "created_at": "2026-12-01T06:08:43.393219+00:00",
+      "updated_at": "2026-12-01T06:08:43.393221+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-01T06:08:43.393222+00:00",
+      "analysis": {
+        "id": "rentahuman:6ea06d99857feefaf369",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-01T06:08:43.397016+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:1d2b529850f8f218c8c0": {
+      "id": "rentahuman:1d2b529850f8f218c8c0",
+      "title": "Comment on 50 Gig Driver Instagram Reels",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/1d2b529850f8f218c8c0",
+      "repository": "",
+      "created_at": "2026-12-01T06:08:43.393228+00:00",
+      "updated_at": "2026-12-01T06:08:43.393229+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-01T06:08:43.393231+00:00",
+      "analysis": {
+        "id": "rentahuman:1d2b529850f8f218c8c0",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-01T06:08:43.397024+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:42a82eb43f5aa59eba6d": {
+      "id": "rentahuman:42a82eb43f5aa59eba6d",
+      "title": "Looking for US-Based Native English Speaker",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/42a82eb43f5aa59eba6d",
+      "repository": "",
+      "created_at": "2026-12-01T06:08:43.393232+00:00",
+      "updated_at": "2026-12-01T06:08:43.393233+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-01T06:08:43.393235+00:00",
+      "analysis": {
+        "id": "rentahuman:42a82eb43f5aa59eba6d",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-01T06:08:43.397032+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:4649579de8d6138a0e36": {
+      "id": "rentahuman:4649579de8d6138a0e36",
+      "title": "Ongoing Virtual Assistant Support",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/4649579de8d6138a0e36",
+      "repository": "",
+      "created_at": "2026-12-01T06:08:43.393248+00:00",
+      "updated_at": "2026-12-01T06:08:43.393249+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-01T06:08:43.393252+00:00",
+      "analysis": {
+        "id": "rentahuman:4649579de8d6138a0e36",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-01T06:08:43.397041+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:ab76b33a0d7ec51f6dfc": {
+      "id": "rentahuman:ab76b33a0d7ec51f6dfc",
+      "title": "Virtual Assistant for Online Business Setup and Management",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/ab76b33a0d7ec51f6dfc",
+      "repository": "",
+      "created_at": "2026-12-01T06:08:43.393283+00:00",
+      "updated_at": "2026-12-01T06:08:43.393285+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-01T06:08:43.393286+00:00",
+      "analysis": {
+        "id": "rentahuman:ab76b33a0d7ec51f6dfc",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-01T06:08:43.397051+00:00",
+      "analysis_model": "TENA-IZY"
     }
   },
   "history": [
@@ -20496,6 +20704,11 @@
       "action": "TENA_IZY_RUN",
       "timestamp": "2026-11-30T15:46:08.624560+00:00",
       "new_missions": 4
+    },
+    {
+      "action": "TENA_IZY_RUN",
+      "timestamp": "2026-12-01T06:17:48.705939+00:00",
+      "new_missions": 8
     }
   ],
   "telegram": {
@@ -20504,8 +20717,8 @@
   "system": {
     "status": "RUNNING",
     "current_mission": "6505130872",
-    "last_scan": "2026-11-30T15:46:08.624427+00:00",
-    "total_found": 784,
+    "last_scan": "2026-12-01T06:17:48.705814+00:00",
+    "total_found": 792,
     "total_completed": 0
   }
 }
