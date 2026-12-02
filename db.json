@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-12-01T06:17:48.705947+00:00",
+  "updated_at": "2026-12-02T02:40:53.171318+00:00",
   "missions": {
     "6506009703": {
       "id": "6506009703",
@@ -20582,6 +20582,240 @@
       "score": 3,
       "analyzed_at": "2026-12-01T06:08:43.397051+00:00",
       "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:1409066299828cb71b30": {
+      "id": "rentahuman:1409066299828cb71b30",
+      "title": "Hiring a Remote Assistant – Competitive Pay!",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/1409066299828cb71b30",
+      "repository": "",
+      "created_at": "2026-12-02T02:31:49.058137+00:00",
+      "updated_at": "2026-12-02T02:31:49.058138+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-02T02:31:49.058140+00:00",
+      "analysis": {
+        "id": "rentahuman:1409066299828cb71b30",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-02T02:31:49.061163+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:0fd99a94fe23e8538c02": {
+      "id": "rentahuman:0fd99a94fe23e8538c02",
+      "title": "Record 3 one-minute sound clips at 3 quiet spots and compare them with a world noise map (phone only, about 45 min)",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/0fd99a94fe23e8538c02",
+      "repository": "",
+      "created_at": "2026-12-02T02:31:49.058143+00:00",
+      "updated_at": "2026-12-02T02:31:49.058144+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-02T02:31:49.058145+00:00",
+      "analysis": {
+        "id": "rentahuman:0fd99a94fe23e8538c02",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-02T02:31:49.061182+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:99887fdb50f98c31e984": {
+      "id": "rentahuman:99887fdb50f98c31e984",
+      "title": "Remote Laptop & AI Platform Participation Opportunity",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/99887fdb50f98c31e984",
+      "repository": "",
+      "created_at": "2026-12-02T02:31:49.058147+00:00",
+      "updated_at": "2026-12-02T02:31:49.058148+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-02T02:31:49.058150+00:00",
+      "analysis": {
+        "id": "rentahuman:99887fdb50f98c31e984",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-02T02:31:49.061190+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:a2440d2f26888fb89a30": {
+      "id": "rentahuman:a2440d2f26888fb89a30",
+      "title": "AI Evaluation Support | PT | Remote",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/a2440d2f26888fb89a30",
+      "repository": "",
+      "created_at": "2026-12-02T02:31:49.058162+00:00",
+      "updated_at": "2026-12-02T02:31:49.058163+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-02T02:31:49.058164+00:00",
+      "analysis": {
+        "id": "rentahuman:a2440d2f26888fb89a30",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-02T02:31:49.061197+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:f696d24a1942a4de41d4": {
+      "id": "rentahuman:f696d24a1942a4de41d4",
+      "title": "Looking for a detail-oriented person for my work - let's connect!",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/f696d24a1942a4de41d4",
+      "repository": "",
+      "created_at": "2026-12-02T02:31:49.058166+00:00",
+      "updated_at": "2026-12-02T02:31:49.058167+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-02T02:31:49.058168+00:00",
+      "analysis": {
+        "id": "rentahuman:f696d24a1942a4de41d4",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-02T02:31:49.061203+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:e5835f95036434d0c8bc": {
+      "id": "rentahuman:e5835f95036434d0c8bc",
+      "title": "Wait in line at Soiffer Haskin (Khaite sample sale) in New York",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/e5835f95036434d0c8bc",
+      "repository": "",
+      "created_at": "2026-12-02T02:31:49.058170+00:00",
+      "updated_at": "2026-12-02T02:31:49.058171+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-02T02:31:49.058172+00:00",
+      "analysis": {
+        "id": "rentahuman:e5835f95036434d0c8bc",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-02T02:31:49.061209+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:703244a7060625171030": {
+      "id": "rentahuman:703244a7060625171030",
+      "title": "Looking for a Reliable US-Based Assistant (Remote, Laptop Required)",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/703244a7060625171030",
+      "repository": "",
+      "created_at": "2026-12-02T02:31:49.058179+00:00",
+      "updated_at": "2026-12-02T02:31:49.058180+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-02T02:31:49.058181+00:00",
+      "analysis": {
+        "id": "rentahuman:703244a7060625171030",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-02T02:31:49.061215+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:233383be66af75f5d3d6": {
+      "id": "rentahuman:233383be66af75f5d3d6",
+      "title": "Realiza una tarea en línea acordada",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/233383be66af75f5d3d6",
+      "repository": "",
+      "created_at": "2026-12-02T02:31:49.058193+00:00",
+      "updated_at": "2026-12-02T02:31:49.058194+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-02T02:31:49.058195+00:00",
+      "analysis": {
+        "id": "rentahuman:233383be66af75f5d3d6",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-02T02:31:49.061222+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:5070c6da8baab8d5add5": {
+      "id": "rentahuman:5070c6da8baab8d5add5",
+      "title": "T-Mobile Android Spam Test - about 5-10 min active work, $15",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/5070c6da8baab8d5add5",
+      "repository": "",
+      "created_at": "2026-12-02T02:31:49.058206+00:00",
+      "updated_at": "2026-12-02T02:31:49.058209+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-02T02:31:49.058210+00:00",
+      "analysis": {
+        "id": "rentahuman:5070c6da8baab8d5add5",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "HIGH",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-02T02:31:49.061233+00:00",
+      "analysis_model": "TENA-IZY"
     }
   },
   "history": [
@@ -20709,6 +20943,11 @@
       "action": "TENA_IZY_RUN",
       "timestamp": "2026-12-01T06:17:48.705939+00:00",
       "new_missions": 8
+    },
+    {
+      "action": "TENA_IZY_RUN",
+      "timestamp": "2026-12-02T02:40:53.171309+00:00",
+      "new_missions": 9
     }
   ],
   "telegram": {
@@ -20717,8 +20956,8 @@
   "system": {
     "status": "RUNNING",
     "current_mission": "6505130872",
-    "last_scan": "2026-12-01T06:17:48.705814+00:00",
-    "total_found": 792,
+    "last_scan": "2026-12-02T02:40:53.171149+00:00",
+    "total_found": 801,
     "total_completed": 0
   }
 }
