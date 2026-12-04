@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-12-04T02:08:52.179510+00:00",
+  "updated_at": "2026-12-04T13:51:00.149856+00:00",
   "missions": {
     "6506009703": {
       "id": "6506009703",
@@ -21466,6 +21466,162 @@
       "score": 3,
       "analyzed_at": "2026-12-04T01:59:44.438674+00:00",
       "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:be8aaca377d3a2b8efcb": {
+      "id": "rentahuman:be8aaca377d3a2b8efcb",
+      "title": "Conduct 10 Short Street Interviews About a Product Idea",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/be8aaca377d3a2b8efcb",
+      "repository": "",
+      "created_at": "2026-12-04T13:41:54.084400+00:00",
+      "updated_at": "2026-12-04T13:41:54.084402+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T13:41:54.084404+00:00",
+      "analysis": {
+        "id": "rentahuman:be8aaca377d3a2b8efcb",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T13:41:54.088250+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:e42c696327340d0c51ce": {
+      "id": "rentahuman:e42c696327340d0c51ce",
+      "title": "Play Watch Dogs 2 on PC by walking 500 steps with the V4llued Steps app, livestreamed",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/e42c696327340d0c51ce",
+      "repository": "",
+      "created_at": "2026-12-04T13:41:54.084422+00:00",
+      "updated_at": "2026-12-04T13:41:54.084423+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T13:41:54.084425+00:00",
+      "analysis": {
+        "id": "rentahuman:e42c696327340d0c51ce",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T13:41:54.088273+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:e62847da7739f4c06640": {
+      "id": "rentahuman:e62847da7739f4c06640",
+      "title": "Recurring Photobooth Maintenance Technician – Barcelona (Evenings & Weekends)",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/e62847da7739f4c06640",
+      "repository": "",
+      "created_at": "2026-12-04T13:41:54.084431+00:00",
+      "updated_at": "2026-12-04T13:41:54.084433+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T13:41:54.084434+00:00",
+      "analysis": {
+        "id": "rentahuman:e62847da7739f4c06640",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T13:41:54.088292+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:fb4f9d1ebf8f82cebc17": {
+      "id": "rentahuman:fb4f9d1ebf8f82cebc17",
+      "title": "Play Bodycam on PC by walking 1,000 steps with the V4llued Steps app, livestreamed",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/fb4f9d1ebf8f82cebc17",
+      "repository": "",
+      "created_at": "2026-12-04T13:41:54.084481+00:00",
+      "updated_at": "2026-12-04T13:41:54.084482+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T13:41:54.084483+00:00",
+      "analysis": {
+        "id": "rentahuman:fb4f9d1ebf8f82cebc17",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T13:41:54.088308+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:95f5ebd1ad7b5b989030": {
+      "id": "rentahuman:95f5ebd1ad7b5b989030",
+      "title": "Play Mafia: Definitive Edition on PC by walking 500 steps with the V4llued Steps app, livestreamed",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/95f5ebd1ad7b5b989030",
+      "repository": "",
+      "created_at": "2026-12-04T13:41:54.084485+00:00",
+      "updated_at": "2026-12-04T13:41:54.084486+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T13:41:54.084488+00:00",
+      "analysis": {
+        "id": "rentahuman:95f5ebd1ad7b5b989030",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T13:41:54.088319+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:692826738b97deb0cbee": {
+      "id": "rentahuman:692826738b97deb0cbee",
+      "title": "Play GTA V on PC by walking 500 steps with the V4llued Steps app, livestreamed",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/692826738b97deb0cbee",
+      "repository": "",
+      "created_at": "2026-12-04T13:41:54.084490+00:00",
+      "updated_at": "2026-12-04T13:41:54.084491+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T13:41:54.084492+00:00",
+      "analysis": {
+        "id": "rentahuman:692826738b97deb0cbee",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T13:41:54.088329+00:00",
+      "analysis_model": "TENA-IZY"
     }
   },
   "history": [
@@ -21608,6 +21764,11 @@
       "action": "TENA_IZY_RUN",
       "timestamp": "2026-12-04T02:08:52.179503+00:00",
       "new_missions": 14
+    },
+    {
+      "action": "TENA_IZY_RUN",
+      "timestamp": "2026-12-04T13:51:00.149848+00:00",
+      "new_missions": 6
     }
   ],
   "telegram": {
@@ -21616,8 +21777,8 @@
   "system": {
     "status": "RUNNING",
     "current_mission": "6505130872",
-    "last_scan": "2026-12-04T02:08:52.179363+00:00",
-    "total_found": 826,
+    "last_scan": "2026-12-04T13:51:00.149677+00:00",
+    "total_found": 832,
     "total_completed": 0
   }
 }
