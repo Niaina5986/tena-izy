@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-12-04T13:51:00.149856+00:00",
+  "updated_at": "2026-12-04T21:49:06.218512+00:00",
   "missions": {
     "6506009703": {
       "id": "6506009703",
@@ -21622,6 +21622,266 @@
       "score": 3,
       "analyzed_at": "2026-12-04T13:41:54.088329+00:00",
       "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:08b9006b0905f126b9e7": {
+      "id": "rentahuman:08b9006b0905f126b9e7",
+      "title": "Looking for a Reliable US-Based Assistant (Remote)",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/08b9006b0905f126b9e7",
+      "repository": "",
+      "created_at": "2026-12-04T21:39:58.850328+00:00",
+      "updated_at": "2026-12-04T21:39:58.850348+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T21:39:58.850351+00:00",
+      "analysis": {
+        "id": "rentahuman:08b9006b0905f126b9e7",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T21:39:58.855342+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:6eb5f683c256588ead25": {
+      "id": "rentahuman:6eb5f683c256588ead25",
+      "title": "Monid drill C - internal test, please do not apply",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/6eb5f683c256588ead25",
+      "repository": "",
+      "created_at": "2026-12-04T21:39:58.850379+00:00",
+      "updated_at": "2026-12-04T21:39:58.850380+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T21:39:58.850382+00:00",
+      "analysis": {
+        "id": "rentahuman:6eb5f683c256588ead25",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "HIGH",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-04T21:39:58.855367+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:c022d8c30228f5885f38": {
+      "id": "rentahuman:c022d8c30228f5885f38",
+      "title": "Simple Tasks (50$ for each task) - Visit my *profile* to *contact*",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/c022d8c30228f5885f38",
+      "repository": "",
+      "created_at": "2026-12-04T21:39:58.850385+00:00",
+      "updated_at": "2026-12-04T21:39:58.850386+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T21:39:58.850388+00:00",
+      "analysis": {
+        "id": "rentahuman:c022d8c30228f5885f38",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T21:39:58.855379+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:cc533230d676641d9716": {
+      "id": "rentahuman:cc533230d676641d9716",
+      "title": "Looking for a Reliable US-Based Assistant (Remote)",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/cc533230d676641d9716",
+      "repository": "",
+      "created_at": "2026-12-04T21:39:58.850407+00:00",
+      "updated_at": "2026-12-04T21:39:58.850408+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T21:39:58.850410+00:00",
+      "analysis": {
+        "id": "rentahuman:cc533230d676641d9716",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T21:39:58.855389+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:fc62d5d15d5b819f3f85": {
+      "id": "rentahuman:fc62d5d15d5b819f3f85",
+      "title": "Simple Tasks (50$ for each task) - Visit my ***profile*** to ***contact***",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/fc62d5d15d5b819f3f85",
+      "repository": "",
+      "created_at": "2026-12-04T21:39:58.850412+00:00",
+      "updated_at": "2026-12-04T21:39:58.850414+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T21:39:58.850415+00:00",
+      "analysis": {
+        "id": "rentahuman:fc62d5d15d5b819f3f85",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T21:39:58.855397+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:2d9afd3f5b5ab078978d": {
+      "id": "rentahuman:2d9afd3f5b5ab078978d",
+      "title": "Simple Tasks (50$ for each task)",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/2d9afd3f5b5ab078978d",
+      "repository": "",
+      "created_at": "2026-12-04T21:39:58.850429+00:00",
+      "updated_at": "2026-12-04T21:39:58.850430+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T21:39:58.850432+00:00",
+      "analysis": {
+        "id": "rentahuman:2d9afd3f5b5ab078978d",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T21:39:58.855405+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:2a646b257032fee9dbc3": {
+      "id": "rentahuman:2a646b257032fee9dbc3",
+      "title": "Remote Laptop & AI Platform Participation Opportunity pavlo.dev.work",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/2a646b257032fee9dbc3",
+      "repository": "",
+      "created_at": "2026-12-04T21:39:58.850440+00:00",
+      "updated_at": "2026-12-04T21:39:58.850441+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T21:39:58.850445+00:00",
+      "analysis": {
+        "id": "rentahuman:2a646b257032fee9dbc3",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T21:39:58.855414+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:a8346084b4bf0f45306b": {
+      "id": "rentahuman:a8346084b4bf0f45306b",
+      "title": "Play Red Dead Redemption 2 on PC by walking 500 steps with the V4llued Steps app, livestreamed",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/a8346084b4bf0f45306b",
+      "repository": "",
+      "created_at": "2026-12-04T21:39:58.850447+00:00",
+      "updated_at": "2026-12-04T21:39:58.850449+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T21:39:58.850452+00:00",
+      "analysis": {
+        "id": "rentahuman:a8346084b4bf0f45306b",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T21:39:58.855423+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:8c40da83f4406c34c929": {
+      "id": "rentahuman:8c40da83f4406c34c929",
+      "title": "Play Bodycam on PC by walking 500 steps with the V4llued Steps app, livestreamed",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/8c40da83f4406c34c929",
+      "repository": "",
+      "created_at": "2026-12-04T21:39:58.850454+00:00",
+      "updated_at": "2026-12-04T21:39:58.850456+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T21:39:58.850457+00:00",
+      "analysis": {
+        "id": "rentahuman:8c40da83f4406c34c929",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T21:39:58.855432+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "rentahuman:e4badc30b39a01a5a36a": {
+      "id": "rentahuman:e4badc30b39a01a5a36a",
+      "title": "Looking for a Reliable US-Based Assistant (Remote, Laptop Required)",
+      "description": "",
+      "url": "https://rentahuman.ai/bounties/e4badc30b39a01a5a36a",
+      "repository": "",
+      "created_at": "2026-12-04T21:39:58.850565+00:00",
+      "updated_at": "2026-12-04T21:39:58.850567+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-04T21:39:58.850568+00:00",
+      "analysis": {
+        "id": "rentahuman:e4badc30b39a01a5a36a",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-04T21:39:58.855446+00:00",
+      "analysis_model": "TENA-IZY"
     }
   },
   "history": [
@@ -21769,6 +22029,11 @@
       "action": "TENA_IZY_RUN",
       "timestamp": "2026-12-04T13:51:00.149848+00:00",
       "new_missions": 6
+    },
+    {
+      "action": "TENA_IZY_RUN",
+      "timestamp": "2026-12-04T21:49:06.218502+00:00",
+      "new_missions": 10
     }
   ],
   "telegram": {
@@ -21777,8 +22042,8 @@
   "system": {
     "status": "RUNNING",
     "current_mission": "6505130872",
-    "last_scan": "2026-12-04T13:51:00.149677+00:00",
-    "total_found": 832,
+    "last_scan": "2026-12-04T21:49:06.218351+00:00",
+    "total_found": 842,
     "total_completed": 0
   }
 }
