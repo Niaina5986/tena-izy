@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-12-05T03:16:37.497476+00:00",
+  "updated_at": "2026-12-05T12:07:23.489342+00:00",
   "missions": {
     "6506009703": {
       "id": "6506009703",
@@ -21908,6 +21908,58 @@
       "score": 3,
       "analyzed_at": "2026-12-05T03:07:35.379293+00:00",
       "analysis_model": "TENA-IZY"
+    },
+    "opire:01M92RMB4A8R14MEQ87QXFGK8M": {
+      "id": "opire:01M92RMB4A8R14MEQ87QXFGK8M",
+      "title": "Example: pre-pay check of an x402 endpoint in a Mastra agent",
+      "description": "",
+      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/3",
+      "repository": "",
+      "created_at": "2026-12-05T11:58:20.180802+00:00",
+      "updated_at": "2026-12-05T11:58:20.180803+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-05T11:58:20.180804+00:00",
+      "analysis": {
+        "id": "opire:01M92RMB4A8R14MEQ87QXFGK8M",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-05T11:58:20.183650+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "opire:01M92RKGTBVWPVEBWFHKWJ8R8Z": {
+      "id": "opire:01M92RKGTBVWPVEBWFHKWJ8R8Z",
+      "title": "Example: pre-pay check of an x402 endpoint in a CrewAI agent",
+      "description": "",
+      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
+      "repository": "",
+      "created_at": "2026-12-05T11:58:20.180805+00:00",
+      "updated_at": "2026-12-05T11:58:20.180806+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-05T11:58:20.180807+00:00",
+      "analysis": {
+        "id": "opire:01M92RKGTBVWPVEBWFHKWJ8R8Z",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-05T11:58:20.183664+00:00",
+      "analysis_model": "TENA-IZY"
     }
   },
   "history": [
@@ -22065,6 +22117,11 @@
       "action": "TENA_IZY_RUN",
       "timestamp": "2026-12-05T03:16:37.497467+00:00",
       "new_missions": 1
+    },
+    {
+      "action": "TENA_IZY_RUN",
+      "timestamp": "2026-12-05T12:07:23.489334+00:00",
+      "new_missions": 2
     }
   ],
   "telegram": {
@@ -22073,8 +22130,8 @@
   "system": {
     "status": "RUNNING",
     "current_mission": "6505130872",
-    "last_scan": "2026-12-05T03:16:37.497335+00:00",
-    "total_found": 843,
+    "last_scan": "2026-12-05T12:07:23.489205+00:00",
+    "total_found": 845,
     "total_completed": 0
   }
 }
