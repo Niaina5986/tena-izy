@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-12-08T11:05:13.273342+00:00",
+  "updated_at": "2026-12-08T22:34:21.374709+00:00",
   "missions": {
     "6506009703": {
       "id": "6506009703",
@@ -21960,6 +21960,32 @@
       "score": 3,
       "analyzed_at": "2026-12-05T11:58:20.183664+00:00",
       "analysis_model": "TENA-IZY"
+    },
+    "opire:01M9AZQW943VYMC9ND6JS80Y4V": {
+      "id": "opire:01M9AZQW943VYMC9ND6JS80Y4V",
+      "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arrives",
+      "description": "",
+      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
+      "repository": "",
+      "created_at": "2026-12-08T22:25:17.287599+00:00",
+      "updated_at": "2026-12-08T22:25:17.287601+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-08T22:25:17.287602+00:00",
+      "analysis": {
+        "id": "opire:01M9AZQW943VYMC9ND6JS80Y4V",
+        "score": 3,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 3,
+      "analyzed_at": "2026-12-08T22:25:17.290678+00:00",
+      "analysis_model": "TENA-IZY"
     }
   },
   "history": [
@@ -22162,6 +22188,11 @@
       "action": "TENA_IZY_RUN",
       "timestamp": "2026-12-08T11:05:13.273333+00:00",
       "new_missions": 0
+    },
+    {
+      "action": "TENA_IZY_RUN",
+      "timestamp": "2026-12-08T22:34:21.374698+00:00",
+      "new_missions": 1
     }
   ],
   "telegram": {
@@ -22170,8 +22201,8 @@
   "system": {
     "status": "RUNNING",
     "current_mission": "6505130872",
-    "last_scan": "2026-12-08T11:05:13.273202+00:00",
-    "total_found": 845,
+    "last_scan": "2026-12-08T22:34:21.374557+00:00",
+    "total_found": 846,
     "total_completed": 0
   }
 }
