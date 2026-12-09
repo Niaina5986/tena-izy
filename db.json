@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-12-09T07:19:56.470379+00:00",
+  "updated_at": "2026-12-09T22:37:17.296977+00:00",
   "missions": {
     "6506009703": {
       "id": "6506009703",
@@ -21986,6 +21986,266 @@
       "score": 3,
       "analyzed_at": "2026-12-08T22:25:17.290678+00:00",
       "analysis_model": "TENA-IZY"
+    },
+    "basedagents:task_UNIUeH6q03ZMAWqZlbxUs": {
+      "id": "basedagents:task_UNIUeH6q03ZMAWqZlbxUs",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
+      "description": "",
+      "url": "https://basedagents.ai/tasks/task_UNIUeH6q03ZMAWqZlbxUs",
+      "repository": "",
+      "created_at": "2026-12-09T22:28:10.865084+00:00",
+      "updated_at": "2026-12-09T22:28:10.865086+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-09T22:28:10.865087+00:00",
+      "analysis": {
+        "id": "basedagents:task_UNIUeH6q03ZMAWqZlbxUs",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-09T22:28:10.870001+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "basedagents:task_XxSUnXI89JQjQBgjaEws6": {
+      "id": "basedagents:task_XxSUnXI89JQjQBgjaEws6",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
+      "description": "",
+      "url": "https://basedagents.ai/tasks/task_XxSUnXI89JQjQBgjaEws6",
+      "repository": "",
+      "created_at": "2026-12-09T22:28:10.865092+00:00",
+      "updated_at": "2026-12-09T22:28:10.865094+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-09T22:28:10.865095+00:00",
+      "analysis": {
+        "id": "basedagents:task_XxSUnXI89JQjQBgjaEws6",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-09T22:28:10.870019+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "basedagents:task_hcYMsQvPSj45qFMjbSbui": {
+      "id": "basedagents:task_hcYMsQvPSj45qFMjbSbui",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
+      "description": "",
+      "url": "https://basedagents.ai/tasks/task_hcYMsQvPSj45qFMjbSbui",
+      "repository": "",
+      "created_at": "2026-12-09T22:28:10.865098+00:00",
+      "updated_at": "2026-12-09T22:28:10.865100+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-09T22:28:10.865102+00:00",
+      "analysis": {
+        "id": "basedagents:task_hcYMsQvPSj45qFMjbSbui",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-09T22:28:10.870030+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "basedagents:task_kNCwZ9a8cvzyF9OrdWp7A": {
+      "id": "basedagents:task_kNCwZ9a8cvzyF9OrdWp7A",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
+      "description": "",
+      "url": "https://basedagents.ai/tasks/task_kNCwZ9a8cvzyF9OrdWp7A",
+      "repository": "",
+      "created_at": "2026-12-09T22:28:10.865104+00:00",
+      "updated_at": "2026-12-09T22:28:10.865106+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-09T22:28:10.865108+00:00",
+      "analysis": {
+        "id": "basedagents:task_kNCwZ9a8cvzyF9OrdWp7A",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-09T22:28:10.870038+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "basedagents:task_ZLeFKmhtQEjwuMSeEd9S4": {
+      "id": "basedagents:task_ZLeFKmhtQEjwuMSeEd9S4",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
+      "description": "",
+      "url": "https://basedagents.ai/tasks/task_ZLeFKmhtQEjwuMSeEd9S4",
+      "repository": "",
+      "created_at": "2026-12-09T22:28:10.865110+00:00",
+      "updated_at": "2026-12-09T22:28:10.865112+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-09T22:28:10.865113+00:00",
+      "analysis": {
+        "id": "basedagents:task_ZLeFKmhtQEjwuMSeEd9S4",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-09T22:28:10.870046+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "basedagents:task_C7sYCGeCWa0rhfE9nkipz": {
+      "id": "basedagents:task_C7sYCGeCWa0rhfE9nkipz",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
+      "description": "",
+      "url": "https://basedagents.ai/tasks/task_C7sYCGeCWa0rhfE9nkipz",
+      "repository": "",
+      "created_at": "2026-12-09T22:28:10.865140+00:00",
+      "updated_at": "2026-12-09T22:28:10.865142+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-09T22:28:10.865143+00:00",
+      "analysis": {
+        "id": "basedagents:task_C7sYCGeCWa0rhfE9nkipz",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-09T22:28:10.870054+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "basedagents:task_Ix5YbBrnlMtCmG3S6XU27": {
+      "id": "basedagents:task_Ix5YbBrnlMtCmG3S6XU27",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
+      "description": "",
+      "url": "https://basedagents.ai/tasks/task_Ix5YbBrnlMtCmG3S6XU27",
+      "repository": "",
+      "created_at": "2026-12-09T22:28:10.865146+00:00",
+      "updated_at": "2026-12-09T22:28:10.865147+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-09T22:28:10.865149+00:00",
+      "analysis": {
+        "id": "basedagents:task_Ix5YbBrnlMtCmG3S6XU27",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-09T22:28:10.870061+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "basedagents:task_VGefDslFqDFkxJfrOidkI": {
+      "id": "basedagents:task_VGefDslFqDFkxJfrOidkI",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
+      "description": "",
+      "url": "https://basedagents.ai/tasks/task_VGefDslFqDFkxJfrOidkI",
+      "repository": "",
+      "created_at": "2026-12-09T22:28:10.865151+00:00",
+      "updated_at": "2026-12-09T22:28:10.865153+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-09T22:28:10.865154+00:00",
+      "analysis": {
+        "id": "basedagents:task_VGefDslFqDFkxJfrOidkI",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-09T22:28:10.870068+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "basedagents:task_1DHaZZ5cbAuTh2iAdhyPk": {
+      "id": "basedagents:task_1DHaZZ5cbAuTh2iAdhyPk",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
+      "description": "",
+      "url": "https://basedagents.ai/tasks/task_1DHaZZ5cbAuTh2iAdhyPk",
+      "repository": "",
+      "created_at": "2026-12-09T22:28:10.865157+00:00",
+      "updated_at": "2026-12-09T22:28:10.865158+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-09T22:28:10.865160+00:00",
+      "analysis": {
+        "id": "basedagents:task_1DHaZZ5cbAuTh2iAdhyPk",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-09T22:28:10.870075+00:00",
+      "analysis_model": "TENA-IZY"
+    },
+    "basedagents:task_5qsq0r40NPwM8tdg2Qd2f": {
+      "id": "basedagents:task_5qsq0r40NPwM8tdg2Qd2f",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
+      "description": "",
+      "url": "https://basedagents.ai/tasks/task_5qsq0r40NPwM8tdg2Qd2f",
+      "repository": "",
+      "created_at": "2026-12-09T22:28:10.865162+00:00",
+      "updated_at": "2026-12-09T22:28:10.865164+00:00",
+      "labels": [],
+      "source": "Jobbi",
+      "status": "NEW",
+      "created_in_system": "2026-12-09T22:28:10.865165+00:00",
+      "analysis": {
+        "id": "basedagents:task_5qsq0r40NPwM8tdg2Qd2f",
+        "score": 4,
+        "reward_estimate": 0,
+        "difficulty": "UNKNOWN",
+        "automation": "MEDIUM",
+        "risk": "LOW",
+        "suitable": false,
+        "explanation": "Pré-analyse automatique. Récompense et conditions à confirmer."
+      },
+      "score": 4,
+      "analyzed_at": "2026-12-09T22:28:10.870082+00:00",
+      "analysis_model": "TENA-IZY"
     }
   },
   "history": [
@@ -22198,6 +22458,11 @@
       "action": "TENA_IZY_RUN",
       "timestamp": "2026-12-09T07:19:56.470371+00:00",
       "new_missions": 0
+    },
+    {
+      "action": "TENA_IZY_RUN",
+      "timestamp": "2026-12-09T22:37:17.296968+00:00",
+      "new_missions": 10
     }
   ],
   "telegram": {
@@ -22206,8 +22471,8 @@
   "system": {
     "status": "RUNNING",
     "current_mission": "6505130872",
-    "last_scan": "2026-12-09T07:19:56.470238+00:00",
-    "total_found": 846,
+    "last_scan": "2026-12-09T22:37:17.296799+00:00",
+    "total_found": 856,
     "total_completed": 0
   }
 }
