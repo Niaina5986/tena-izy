@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "updated_at": "2026-12-26T19:52:36.743399+00:00",
+  "updated_at": "2026-12-26T23:12:24.941333+00:00",
   "missions": {
     "6506009703": {
       "id": "6506009703",
@@ -22764,6 +22764,11 @@
       "action": "TENA_IZY_RUN",
       "timestamp": "2026-12-26T19:52:36.743390+00:00",
       "new_missions": 0
+    },
+    {
+      "action": "TENA_IZY_RUN",
+      "timestamp": "2026-12-26T23:12:24.941323+00:00",
+      "new_missions": 0
     }
   ],
   "telegram": {
@@ -22772,7 +22777,7 @@
   "system": {
     "status": "RUNNING",
     "current_mission": "6505130872",
-    "last_scan": "2026-12-26T19:52:36.743265+00:00",
+    "last_scan": "2026-12-26T23:12:24.941185+00:00",
     "total_found": 857,
     "total_completed": 0
   }
